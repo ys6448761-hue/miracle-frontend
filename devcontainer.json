@@ -1,0 +1,14 @@
+{
+  "name": "storybook-env",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:20",
+  "forwardPorts": [6006],
+  "postCreateCommand": "npm install && npm run storybook",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "dbaeumer.vscode-eslint",
+        "esbenp.prettier-vscode"
+      ]
+    }
+  }
+}
